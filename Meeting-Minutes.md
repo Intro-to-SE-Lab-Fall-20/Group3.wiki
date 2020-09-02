@@ -5,3 +5,6 @@
 
 ## Meeting 2 - 09/02/2020
 * Discussed on the progress for sprint 1.
+* Shared work for user stories.
+* Proof reading of SRS document
+* Scheduled next meeting for Friday
