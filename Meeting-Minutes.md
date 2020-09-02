@@ -1,4 +1,7 @@
-## First Meeting - 08/28/2020
+## Meeting 1 - 08/28/2020
 * Introduced ourselves
 * Discussed about System Requirement Specification document
 * Shared the work for Sprint 1 submission
+
+## Meeting 2 - 09/02/2020
+* Discussed on the progress for sprint 1.
