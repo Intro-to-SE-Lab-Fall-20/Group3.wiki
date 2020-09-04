@@ -47,13 +47,25 @@ The user should be able to compose, edit, and send emails to other users.
 ***
 
 ## Send Attachments
-The user should be able to send attachments
+The user should be able to send attachments in an email.
 
 ### Priority: High
 ### Core Feature
 
 ### Task Breakdown:
-* Create textbox field to input username
-* Create a field to input password
-* Create button to login
+* Create a button to initiate sending an attachment
+* Enable the user to search through their files
+* Show the attachment name and file extension in the email
 
+***
+
+## Search and Forward Emails
+The user should be able to search through their emails and have a list of matching emails.
+
+### Priority: High
+### Core Feature
+
+### Task Breakdown:
+* Create a textbox for the search query
+* Send a query to the database to find matching emails
+* Display the matching emails to the user as a list
