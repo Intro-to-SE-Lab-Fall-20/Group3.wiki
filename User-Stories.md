@@ -42,5 +42,6 @@ The user should be able to compose, edit, and send emails to other users.
 * Create textbox field to enter recipient email address
 * Create textbox field to enter email Subject
 * Create textbox field to enter email Body
+* Create button for Send
 
 ***
