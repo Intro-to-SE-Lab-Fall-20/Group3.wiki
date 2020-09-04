@@ -8,3 +8,8 @@
 * Shared work for user stories.
 * Proof reading of SRS document
 * Scheduled next meeting for Friday
+
+## Meeting 3 - 09/04/2020
+* Reviewed the final SRS document version
+* Updated and reviewed user stories
+* Reviewed pull requests
