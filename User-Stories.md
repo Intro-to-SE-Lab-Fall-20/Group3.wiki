@@ -45,3 +45,15 @@ The user should be able to compose, edit, and send emails to other users.
 * Create button for Send
 
 ***
+
+## Send Attachments
+The user should be able to send attachments
+
+### Priority: High
+### Core Feature
+
+### Task Breakdown:
+* Create textbox field to input username
+* Create a field to input password
+* Create button to login
+
