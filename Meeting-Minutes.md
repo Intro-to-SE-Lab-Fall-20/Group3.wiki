@@ -13,3 +13,12 @@
 * Reviewed the final SRS document version
 * Updated and reviewed user stories
 * Reviewed pull requests
+
+## Meeting 4 - 09/13/2020
+* Discussed about Class and Sequence diagrams
+* Shared the work for diagrams
+
+## Meeting 5 - 09/20/2020
+* Verified Class and Sequence diagrams
+* Discussed about the core features implementation
+* Distributed work among us for Sprint 2 submission
