@@ -22,3 +22,7 @@
 * Verified Class and Sequence diagrams
 * Discussed about the core features implementation
 * Distributed work among us for Sprint 2 submission
+
+## Meeting 6 - 09/25/2020
+* Verified code
+* Reviewed grading rubrics and completed
