@@ -8,7 +8,6 @@ The user should be able to sign up to the email client to use the features avail
 * The password should have atleast 6 characters, 1 number, 1 uppercase letter, 1 lowercase letter, one special character.
 
 ### Task Breakdown:
-* Create textbox field to input firstname, lastname
 * Create textbox field to input username
 * Create a field to input password
 * Password characters should be masked
