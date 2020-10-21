@@ -26,3 +26,15 @@
 ## Meeting 6 - 09/25/2020
 * Verified code
 * Reviewed grading rubrics and completed
+
+## Meeting 7 - 10/04/2020
+* Discussed the core features to be implemented
+* Distributed implementation of features
+
+## Meeting 8 - 10/12/2020
+* Discussed the progress on implementation part
+* Previewed already implemented ones
+
+## Meeting 9 - 10/20/2020
+* Implemented all features and tested
+* Discussed about presentation for lab session
