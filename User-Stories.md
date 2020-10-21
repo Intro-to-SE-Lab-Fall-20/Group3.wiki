@@ -2,6 +2,8 @@
 The user should be able to sign up to the email client to use the features available inside it.
 
 ### Priority: High
+### Risk: Medium
+### Story Points: 4
 ### Core Feature
 
 ### Sub stories:
@@ -21,6 +23,8 @@ The user should be able to sign up to the email client to use the features avail
 The user should be able to login with registered username and password to access their account.
 
 ### Priority: High
+### Risk: Medium
+### Story Points: 4
 ### Core Feature
 
 ### Task Breakdown:
@@ -34,6 +38,8 @@ The user should be able to login with registered username and password to access
 The user should be able to compose, edit, and send emails to other users.
 
 ### Priority: High
+### Risk: Medium
+### Story Points: 4
 ### Core Feature
 
 ### Task Breakdown:
@@ -49,6 +55,8 @@ The user should be able to compose, edit, and send emails to other users.
 The user should be able to send attachments in an email.
 
 ### Priority: High
+### Risk: Medium
+### Story Points: 4
 ### Core Feature
 
 ### Task Breakdown:
@@ -62,6 +70,8 @@ The user should be able to send attachments in an email.
 The user should be able to search through their emails and have a list of matching emails.
 
 ### Priority: High
+### Risk: Medium
+### Story Points: 4
 ### Core Feature
 
 ### Task Breakdown:
