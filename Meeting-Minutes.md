@@ -38,3 +38,7 @@
 ## Meeting 9 - 10/20/2020
 * Implemented all features and tested
 * Discussed about presentation for lab session
+
+## Meeting 10 - 10/22/2020
+* Discussed about Test plan template
+* Completed Sprint3 requirements
